@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Masukkan Jam Kerja</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .info { background-color: #ffffe0; border-left: 5px solid #ffcc00; padding: 10px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <h1>Kalkulator Upah Honorer</h1>
+
+    <div class="info">
+        ℹ️ Aturan: Upah normal Rp 2.000/jam (hingga 48 jam). Upah lembur Rp 3.000/jam (di atas 48 jam).
+    </div>
+    
+    <form method="POST" action="soal2.php">
+        <label for="jam_kerja">Masukkan jumlah jam kerja selama satu minggu:</label>
+        <input type="number" id="jam_kerja" name="jam_kerja" required min="0" placeholder="">
+        <br><br>
+        <button type="submit">Hitung Total Upah</button>
+    </form>
+
+</body>
+</html>
